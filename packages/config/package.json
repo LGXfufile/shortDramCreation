@@ -1,0 +1,9 @@
+{
+  "name": "@short-drama/config",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "types": "index.ts",
+  "dependencies": {
+    "@short-drama/types": "workspace:*"
+  }
+}
